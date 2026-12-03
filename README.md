@@ -1,8 +1,10 @@
-# BPT Kit Configurator
+﻿# BPT Kit Configurator
 
 Офлайн-конфигуратор артикулов наборов для инвазивного измерения артериального давления
 (BPT — Blood Pressure Transducer Kit). Собирает код по структуре классификатора,
 проверяет сочетаемость компонентов и показывает стандартные позиции из каталога.
+
+**Демо:** https://mary-rnd.github.io/bpt-kit-configurator/
 
 Готовый файл — `index.html`. Он полностью автономен: данные, стили, скрипты,
 переводы и инструкция встроены внутрь. Интернет не нужен.
@@ -124,6 +126,8 @@ python build.py
 2. Pick the connector, line, infusion set, holder and cable.
 3. Review the class, composition and validation messages in the right panel.
 4. Copy the SKU, save the build or export a specification.
+
+**Live demo:** https://mary-rnd.github.io/bpt-kit-configurator/
 
 No installation, no network access. The file is fully self-contained.
 
