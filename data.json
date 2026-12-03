@@ -1,0 +1,2954 @@
+{
+ "meta": {
+  "source": "BPT Kit Catalog EN - revised at 14th August.xlsx",
+  "generated": "03.12.2026 19:26",
+  "format": "BPT - [CONN] -[LINE]-[INF]-[HOLD]"
+ },
+ "connectors": [
+  {
+   "code": "A",
+   "brand": "Abbott",
+   "desc": "Abbott (Hospira) compatible connector",
+   "descRu": "Abbott (Hospira), совместимый разъём",
+   "note": "Compatible with Abbott/Hospira monitors",
+   "noteRu": "Совместим с мониторами Abbott/Hospira"
+  },
+  {
+   "code": "B",
+   "brand": "BD",
+   "desc": "Becton Dickinson connector",
+   "descRu": "Разъём Becton Dickinson",
+   "note": "Compatible with BD monitors",
+   "noteRu": "Совместим с мониторами BD"
+  },
+  {
+   "code": "U",
+   "brand": "Utah",
+   "desc": "Utah Medical connector",
+   "descRu": "Разъём Utah Medical",
+   "note": "Compatible with Utah Medical monitors",
+   "noteRu": "Совместим с мониторами Utah Medical"
+  },
+  {
+   "code": "E",
+   "brand": "Edwards",
+   "desc": "Edwards Lifesciences connector",
+   "descRu": "Разъём Edwards Lifesciences",
+   "note": "Compatible with Edwards monitors",
+   "noteRu": "Совместим с мониторами Edwards"
+  },
+  {
+   "code": "P",
+   "brand": "PVB",
+   "desc": "PVB connector",
+   "descRu": "Разъём PVB",
+   "note": "Compatible with PVB monitors",
+   "noteRu": "Совместим с мониторами PVB"
+  },
+  {
+   "code": "S",
+   "brand": "USB",
+   "desc": "USB-type medical connector",
+   "descRu": "Медицинский разъём USB-типа",
+   "note": "Compatible with USB-type monitors",
+   "noteRu": "Совместим с мониторами USB-типа"
+  },
+  {
+   "code": "M",
+   "brand": "Medex",
+   "desc": "Medex (Cardinal Health) connector",
+   "descRu": "Разъём Medex (Cardinal Health)",
+   "note": "Compatible with Medex/Cardinal Health monitors",
+   "noteRu": "Совместим с мониторами Medex/Cardinal Health"
+  },
+  {
+   "code": "R",
+   "brand": "Mindray",
+   "desc": "Mindray connector",
+   "descRu": "Разъём Mindray",
+   "note": "Compatible with Mindray monitors",
+   "noteRu": "Совместим с мониторами Mindray"
+  },
+  {
+   "code": "N",
+   "brand": "B.Braun",
+   "desc": "B.Braun connector",
+   "descRu": "Разъём B.Braun",
+   "note": "Compatible with B.Braun monitors",
+   "noteRu": "Совместим с мониторами B.Braun"
+  }
+ ],
+ "caps": [
+  {
+   "code": "CAP-VM-R",
+   "desc": "Vented male luer cap, red",
+   "descRu": "Вентилируемая колпачковая крышка, красная",
+   "qty": "1-3 pcs",
+   "type": "Vented Male Luer"
+  },
+  {
+   "code": "CAP-VM-W",
+   "desc": "Vented male luer cap, white",
+   "descRu": "Вентилируемая колпачковая крышка, белая",
+   "qty": "1-3 pcs",
+   "type": "Vented Male Luer"
+  },
+  {
+   "code": "CAP-VM-B",
+   "desc": "Vented male luer cap, blue",
+   "descRu": "Вентилируемая колпачковая крышка, синяя",
+   "qty": "1-3 pcs",
+   "type": "Vented Male Luer"
+  },
+  {
+   "code": "CAP-MF",
+   "desc": "Male-female cap (plug)",
+   "descRu": "Крышка-заглушка «папа–мама»",
+   "qty": "1-9 pcs",
+   "type": "Plug"
+  },
+  {
+   "code": "STK",
+   "desc": "Identification sticker",
+   "descRu": "Идентификационная наклейка",
+   "qty": "1-3 pcs",
+   "type": "Labeling"
+  }
+ ],
+ "infusions": [
+  {
+   "code": "0",
+   "nameEn": "No infusion set",
+   "nameRu": "Без инфузионного набора",
+   "descEn": "Component not included",
+   "descRu": "Компонент не включён",
+   "pieces": 0
+  },
+  {
+   "code": "1W",
+   "nameEn": "Infusion set, one-way",
+   "nameRu": "Инфузионный набор, 1 ход",
+   "descEn": "Infusion set, one-way · 1 pc",
+   "descRu": "Инфузионный набор, 1 ход · 1 шт",
+   "pieces": 1
+  },
+  {
+   "code": "2W",
+   "nameEn": "Infusion set, two-way",
+   "nameRu": "Инфузионный набор, 2 хода",
+   "descEn": "Infusion set, two-way · 1 pc",
+   "descRu": "Инфузионный набор, 2 хода · 1 шт",
+   "pieces": 2
+  },
+  {
+   "code": "3W",
+   "nameEn": "Infusion set, three-way",
+   "nameRu": "Инфузионный набор, 3 хода",
+   "descEn": "Infusion set, three-way · 1 pc",
+   "descRu": "Инфузионный набор, 3 хода · 1 шт",
+   "pieces": 3
+  }
+ ],
+ "lines": [
+  {
+   "code": "CL",
+   "short": "01",
+   "desc": "Standard extension line, Pressure line, transparent, with 3-way stopcock, standard length",
+   "descRu": "стандартная линия давления, прозрачная (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "1"
+  },
+  {
+   "code": "RL",
+   "short": "02",
+   "desc": "Standard extension line, Pressure line, red, with 3-way stopcock,standard length",
+   "descRu": "стандартная линия давления, красная (100 см)",
+   "spec": "3-way stopcock + extension line 20cm + pressure line 100cm; red; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BL",
+   "short": "03",
+   "desc": "Standard extension line, Pressure line, blue, with 3-way stopcock, standard length",
+   "descRu": "стандартная линия давления, синяя (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100 cm; blue; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "blue"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "1"
+  },
+  {
+   "code": "CL1",
+   "short": "04",
+   "desc": "Pressure line, transparent, with 3-way stopcock, standard extended length",
+   "descRu": "стандартная линия давления, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above;1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "RL1",
+   "short": "05",
+   "desc": "Standard extension line, Pressure line, red, with 3-way stopcock,standard extended length",
+   "descRu": "стандартная линия давления, красная (120 см)",
+   "spec": "3-way stopcock + extension line 30cm + pressure line 120cm; red; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BL1",
+   "short": "06",
+   "desc": "Standard extension line, Pressure line, blue, with 3-way stopcock, standard extended length",
+   "descRu": "стандартная линия давления, синяя (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120 cm; blue; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "blue"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "CL2",
+   "short": "07",
+   "desc": "Standard extension line, Pressure line, transparent, with 3-way stopcock, long length",
+   "descRu": "стандартная линия давления, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above;1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "RL2",
+   "short": "08",
+   "desc": "Standard extension line, Pressure line, red, with 3-way stopcock,long length",
+   "descRu": "стандартная линия давления, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30cm + pressure line 150cm; red; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BL2",
+   "short": "09",
+   "desc": "Standard extension line, Pressure line, blue, with 3-way stopcock, long length",
+   "descRu": "стандартная линия давления, синяя (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150 cm; blue; caps same as above; 1 pcs",
+   "pieces": 1,
+   "closed": "none",
+   "colors": [
+    "blue"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCRL",
+   "short": "10",
+   "desc": "Extension line with Closed system Blood collection tube type 1, red, standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, красная (120 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; red; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCCL",
+   "short": "11",
+   "desc": "Extension line with Closed system Blood collection tube type 1, transparent, standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, прозрачная (120 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; transparent; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCRL1",
+   "short": "12",
+   "desc": "Extension line with Closed system Blood collection tube type 1, red, standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, красная (150 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; red; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCCL1",
+   "short": "13",
+   "desc": "Extension line with Closed system Blood collection tube type 1, transparent, standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, прозрачная (150 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; transparent; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCRL2",
+   "short": "14",
+   "desc": "Extension line with Closed system Blood collection tube type 1, red, long length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, красная (180 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 180 cm; red; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    180
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BCCL2",
+   "short": "15",
+   "desc": "Extension line with Closed system Blood collection tube type 1, transparent, long length",
+   "descRu": "линия с закрытой системой забора крови, тип 1, прозрачная (180 см)",
+   "spec": "Needle-free sampling port + 3-way stopcock with restricted syringe; 180 cm; transparent;caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    180
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSRL",
+   "short": "16",
+   "desc": "Extension line with Closed system Blood collection tube type 2, red,standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, красная (120 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; red; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSCL",
+   "short": "17",
+   "desc": "Extension line with Closed system Blood collection tube type 2, transparent,standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, прозрачная (120 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; transparent; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    120
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSRL1",
+   "short": "18",
+   "desc": "Extension line with Closed system Blood collection tube type 2, red,standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, красная (150 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; red; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSCL1",
+   "short": "19",
+   "desc": "Extension line with Closed system Blood collection tube type 2, transparent,standard length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, прозрачная (150 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; transparent; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    150
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSRL2",
+   "short": "20",
+   "desc": "Extension line with Closed system Blood collection tube type 2, red,long length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, красная (180 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; red; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "red"
+   ],
+   "lengths": [
+    180
+   ],
+   "group": "1"
+  },
+  {
+   "code": "BSCL2",
+   "short": "21",
+   "desc": "Extension line with Closed system Blood collection tube type 2, transparent,long length",
+   "descRu": "линия с закрытой системой забора крови, тип 2, прозрачная (180 см)",
+   "spec": "Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; transparent; caps same as above; 1 pc",
+   "pieces": 1,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    180
+   ],
+   "group": "1"
+  },
+  {
+   "code": "2CL",
+   "short": "22",
+   "desc": "2 pcs of LINE-CL",
+   "descRu": "2 × стандартная линия давления, прозрачная (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 2 pcs",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "2"
+  },
+  {
+   "code": "2CL1",
+   "short": "23",
+   "desc": "2 pcs of LINE-CL1",
+   "descRu": "2 × стандартная линия давления, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above;2 pcs",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "2CL2",
+   "short": "24",
+   "desc": "2 pcs of LINE-CL2",
+   "descRu": "2 × стандартная линия давления, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above;2 pcs",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "RL-BL",
+   "short": "25",
+   "desc": "LINE-RL + LINE-BL",
+   "descRu": "стандартная линия давления, красная (100 см) + стандартная линия давления, синяя (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; red; caps same as above; 1 pcs. The same but in blue 1 pc.",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "red",
+    "blue"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "2"
+  },
+  {
+   "code": "RL1-BL1",
+   "short": "26",
+   "desc": "LINE-RL1 + LINE-BL1",
+   "descRu": "стандартная линия давления, красная (120 см) + стандартная линия давления, синяя (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; red; caps same as above; 1 pcs. The same but in blue 1 pc.",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "red",
+    "blue"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "RL2-BL2",
+   "short": "27",
+   "desc": "LINE-RL2+ LINE-BL2",
+   "descRu": "стандартная линия давления, красная (150 см) + стандартная линия давления, синяя (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; red; caps same as above; 1 pcs. The same but in blue 1 pc.",
+   "pieces": 2,
+   "closed": "none",
+   "colors": [
+    "red",
+    "blue"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL-BCCL",
+   "short": "28",
+   "desc": "LINE-CL+LINE-BCCL",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 1, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL-BSCL",
+   "short": "29",
+   "desc": "LINE-CL+LINE-BSCL",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 2, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL1-BCCL1",
+   "short": "30",
+   "desc": "LINE-CL1+LINE-BCCL1",
+   "descRu": "стандартная линия давления, прозрачная (120 см) + линия с закрытой системой забора крови, тип 1, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL1-BSCL1",
+   "short": "31",
+   "desc": "LINE-CL1+LINE-BSCL1",
+   "descRu": "стандартная линия давления, прозрачная (120 см) + линия с закрытой системой забора крови, тип 2, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL2-BCCL2",
+   "short": "32",
+   "desc": "LINE-CL2+LINE-BCCL2",
+   "descRu": "стандартная линия давления, прозрачная (150 см) + линия с закрытой системой забора крови, тип 1, прозрачная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 180cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL2-BSCL2",
+   "short": "33",
+   "desc": "LINE-CL2+LINE-BSCL2",
+   "descRu": "стандартная линия давления, прозрачная (150 см) + линия с закрытой системой забора крови, тип 2, прозрачная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL-BCRL",
+   "short": "34",
+   "desc": "LINE-BL+LINE-BCRL",
+   "descRu": "стандартная линия давления, синяя (100 см) + линия с закрытой системой забора крови, тип 1, красная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; blue; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL-BSRL",
+   "short": "35",
+   "desc": "LINE-BL+LINE-BSRL",
+   "descRu": "стандартная линия давления, синяя (100 см) + линия с закрытой системой забора крови, тип 2, красная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; blue; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL1-BCRL1",
+   "short": "36",
+   "desc": "LINE-BL1+LINE-BCRL1",
+   "descRu": "стандартная линия давления, синяя (120 см) + линия с закрытой системой забора крови, тип 1, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; blue; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL1-BSRL1",
+   "short": "37",
+   "desc": "LINE-BL1+LINE-BSRL1",
+   "descRu": "стандартная линия давления, синяя (120 см) + линия с закрытой системой забора крови, тип 2, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; blue; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL2-BCRL2",
+   "short": "38",
+   "desc": "LINE-BL2+LINE-BCRL2",
+   "descRu": "стандартная линия давления, синяя (150 см) + линия с закрытой системой забора крови, тип 1, красная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; blue; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 180cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type1",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "2"
+  },
+  {
+   "code": "BL2-BSRL2",
+   "short": "39",
+   "desc": "LINE-BL2+LINE-BSRL2",
+   "descRu": "стандартная линия давления, синяя (150 см) + линия с закрытой системой забора крови, тип 2, красная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; blue; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "2"
+  },
+  {
+   "code": "CL-BSCL2",
+   "short": "—",
+   "desc": "LINE-CL + LINE-BSCL2",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 2, прозрачная (180 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 1 pcs | Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; transparent; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100,
+    180
+   ],
+   "group": "2",
+   "catalogOnly": true
+  },
+  {
+   "code": "CL-BSRL2",
+   "short": "—",
+   "desc": "LINE-CL + LINE-BSRL2",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 2, красная (180 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 1 pcs | Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; red; caps same as above; 1 pc",
+   "pieces": 2,
+   "closed": "type2",
+   "colors": [
+    "transparent",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100,
+    180
+   ],
+   "group": "2",
+   "catalogOnly": true
+  },
+  {
+   "code": "3CL",
+   "short": "40",
+   "desc": "3 pcs of LINE-CL",
+   "descRu": "3 × стандартная линия давления, прозрачная (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; non-vented male luer caps (red/white/blue), vented female luer caps (red/white/blue); 3 pcs",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "3"
+  },
+  {
+   "code": "3CL1",
+   "short": "41",
+   "desc": "3 pcs of LINE-CL1",
+   "descRu": "3 × стандартная линия давления, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above;3 pcs",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "3CL2",
+   "short": "42",
+   "desc": "3 pcs of LINE-CL2",
+   "descRu": "3 × стандартная линия давления, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above;3 pcs",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL-BL-RL",
+   "short": "43",
+   "desc": "3 pcs of LINE-CL",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + стандартная линия давления, синяя (100 см) + стандартная линия давления, красная (100 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; caps same as above ;one in transparent, one in blue ,one in red, 3 pcs in total",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL1-BL1-RL1",
+   "short": "44",
+   "desc": "3 pcs of LINE-CL1",
+   "descRu": "стандартная линия давления, прозрачная (120 см) + стандартная линия давления, синяя (120 см) + стандартная линия давления, красная (120 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; caps same as above;one in transparent, one in blue ,one in red, 3 pcs in total",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL2-BL2-RL2",
+   "short": "45",
+   "desc": "3 pcs of LINE-CL2",
+   "descRu": "стандартная линия давления, прозрачная (150 см) + стандартная линия давления, синяя (150 см) + стандартная линия давления, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; one in transparent, one in blue ,one in red, 3 pcs in total",
+   "pieces": 3,
+   "closed": "none",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL-BCCL",
+   "short": "46",
+   "desc": "2 pcs of LINE-CL+1 pc of LINE-BCCL",
+   "descRu": "2 × стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 1, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL-BSCL",
+   "short": "47",
+   "desc": "2 pcs of LINE-CL+1 pc of LINE-BSCL",
+   "descRu": "2 × стандартная линия давления, прозрачная (100 см) + линия с закрытой системой забора крови, тип 2, прозрачная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL1-BCCL1",
+   "short": "48",
+   "desc": "2 pcs of LINE-CL1+1 pc of LINE-BCCL1",
+   "descRu": "2 × стандартная линия давления, прозрачная (120 см) + линия с закрытой системой забора крови, тип 1, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL1-BSCL1",
+   "short": "49",
+   "desc": "2 pcs of LINE-CL1+1 pc of LINE-BSCL1",
+   "descRu": "2 × стандартная линия давления, прозрачная (120 см) + линия с закрытой системой забора крови, тип 2, прозрачная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL2-BCCL2",
+   "short": "50",
+   "desc": "2 pcs of LINE-CL2+1 pc of LINE-BCCL2",
+   "descRu": "2 × стандартная линия давления, прозрачная (150 см) + линия с закрытой системой забора крови, тип 1, прозрачная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 180cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "3"
+  },
+  {
+   "code": "2CL2-BSCL2",
+   "short": "51",
+   "desc": "2 pcs of LINE-CL2+1 pc of LINE-BSCL2",
+   "descRu": "2 × стандартная линия давления, прозрачная (150 см) + линия с закрытой системой забора крови, тип 2, прозрачная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; transparent; caps same as above 1 pcs. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; transparent; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL-BL-BCRL",
+   "short": "52",
+   "desc": "LINE-CL+ LINE-BL+ LINE-BCRL",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + стандартная линия давления, синяя (100 см) + линия с закрытой системой забора крови, тип 1, красная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; blue; caps same as above 1 pcs, the same one but in transparent 1 pcs. Needle-free sampling port + 3-way stopcock with restricted syringe; 120cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL-BL-BSRL",
+   "short": "53",
+   "desc": "LINE-CL+LINE-BL+LINE-BSRL",
+   "descRu": "стандартная линия давления, прозрачная (100 см) + стандартная линия давления, синяя (100 см) + линия с закрытой системой забора крови, тип 2, красная (120 см)",
+   "spec": "3-way stopcock + extension line 20 cm + pressure line 100cm; blue; caps same as above 1 pcs, the same one but in transparent 1 pcs.Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 120 cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    20,
+    100,
+    120
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL1-BL1-BCRL1",
+   "short": "54",
+   "desc": "LINE-CL1 +LINE-BL1+LINE-BCRL1",
+   "descRu": "стандартная линия давления, прозрачная (120 см) + стандартная линия давления, синяя (120 см) + линия с закрытой системой забора крови, тип 1, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; blue; caps same as above 1 pcs, the same one but in transparent 1 pc. Needle-free sampling port + 3-way stopcock with restricted syringe; 150cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL1-BL1-BSRL1",
+   "short": "55",
+   "desc": "LINE-CL1+LINE-BL1+LINE-BSRL1",
+   "descRu": "стандартная линия давления, прозрачная (120 см) + стандартная линия давления, синяя (120 см) + линия с закрытой системой забора крови, тип 2, красная (150 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 120cm; blue; caps same as above 1 pcs, the same one but in transparent 1 pc. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 150 cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    120,
+    150
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL2-BL2-BCRL2",
+   "short": "56",
+   "desc": "LINE-CL2+LINE-BL2+LINE-BCRL2",
+   "descRu": "стандартная линия давления, прозрачная (150 см) + стандартная линия давления, синяя (150 см) + линия с закрытой системой забора крови, тип 1, красная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; blue; caps same as above 1 pcs , the same one but in transparent 1 pc. Needle-free sampling port + 3-way stopcock with restricted syringe; 180cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type1",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "3"
+  },
+  {
+   "code": "CL2-BL2-BSRL2",
+   "short": "57",
+   "desc": "LINE-CL2+LINE-BL2+LINE-BSRL2",
+   "descRu": "стандартная линия давления, прозрачная (150 см) + стандартная линия давления, синяя (150 см) + линия с закрытой системой забора крови, тип 2, красная (180 см)",
+   "spec": "3-way stopcock + extension line 30 cm + pressure line 150cm; blue; caps same as above 1 pcs , the same one but in transparent 1 pc. Sampling port + 3-way stopcock + 3-way stopcock with restricted syringe; 180 cm; red; caps same as above; 1 pc",
+   "pieces": 3,
+   "closed": "type2",
+   "colors": [
+    "transparent",
+    "blue",
+    "red"
+   ],
+   "lengths": [
+    30,
+    150,
+    180
+   ],
+   "group": "3"
+  }
+ ],
+ "holders": [
+  {
+   "code": "0",
+   "item": "—",
+   "descEn": "No holder (IV mount not included)",
+   "descRu": "Без крепления (IV mount не включён)",
+   "qty": ""
+  },
+  {
+   "code": "H1",
+   "item": "HLD-1",
+   "descEn": "IV mount / holder, type 1",
+   "descRu": "Крепление для инфузионной стойки, тип 1",
+   "qty": "1 pc"
+  },
+  {
+   "code": "H2",
+   "item": "HLD-2",
+   "descEn": "IV mount / holder, type 2",
+   "descRu": "Крепление для инфузионной стойки, тип 2",
+   "qty": "1 pc"
+  }
+ ],
+ "cables": {
+  "count": 603,
+  "prefix": "C",
+  "digits": 3,
+  "desc": "Extension cable (603 types)",
+  "descRu": "Кабель расширения (603 типа)",
+  "first": "C001",
+  "last": "C603"
+ },
+ "structure": {
+  "format": "BPT - [CONN] -[LINE]-[INF]-[HOLD]",
+  "intro": "BPT = Blood Pressure Transducer Kit. Each block encodes a specific product parameter per design documentation. '0' = component not included.",
+  "introRu": "BPT = Blood Pressure Transducer Kit. Каждый блок кодирует параметр изделия по конструкторской документации. «0» = компонент не включён.",
+  "note": "NOTE FOR REGISTRATION: The SKU is formed by the manufacturer in accordance with the design documentation (DD) and component specification. Each SKU block corresponds to a product parameter defined in the DD. Variation of cap quantities (1-3 or 1-9 pcs) and tube lengths (20/30 cm extension, 100/120/150 cm pressure line) is performed within the registered product composition without changing the base SKU.",
+  "noteRu": "SKU формируется производителем в соответствии с конструкторской документацией (КД) и спецификацией компонентов. Каждый блок SKU соответствует параметру изделия, определённому в КД. Изменение количества крышек (1–3 или 1–9 шт) и длины трубок (20/30 см удлинитель, 100/120/150 см линия давления) выполняется в пределах зарегистрированного состава изделия без изменения базового SKU.",
+  "blocks": [
+   {
+    "position": "1",
+    "block": "[CONN]",
+    "parameter": "Patient monitor connector type",
+    "parameterRu": "Тип разъёма монитора пациента",
+    "values": "A / B/ U/ E/ P/ S / M / R / N",
+    "valuesRu": "A / B / U / E / P / S / M / R / N",
+    "variants": "9",
+    "example": "A"
+   },
+   {
+    "position": "2",
+    "block": "[LINE]",
+    "parameter": "Extension line (standard extension line or extension line with closed system blood collection in different lengths and colors)",
+    "parameterRu": "Линия (стандартная или с закрытой системой забора крови, разные длины и цвета)",
+    "values": "CL (transparent) / RL (red) / BL (blue) / 0 (none)/2M(Blue&Red,in 2 way)/3M (blue& Red&Transparent, in 3 way)",
+    "valuesRu": "CL (прозрачная) / RL (красная) / BL (синяя) / 0 (нет) / 2M (синяя и красная, 2 линии) / 3M (синяя, красная и прозрачная, 3 линии)",
+    "variants": "6",
+    "example": "CL"
+   },
+   {
+    "position": "3",
+    "block": "[INF]",
+    "parameter": "Infusion set",
+    "parameterRu": "Инфузионный набор",
+    "values": "1W (one-way) / 2W (two-way) / 3W (three-way) / 0 (none)",
+    "valuesRu": "1W (один ход) / 2W (два) / 3W (три) / 0 (нет)",
+    "variants": "",
+    "example": ""
+   },
+   {
+    "position": "4",
+    "block": "[HOLD]",
+    "parameter": "IV mount / holder",
+    "parameterRu": "Крепление IV-магистрали",
+    "values": "H1 (type 1) / H2 (type 2) / 0 (none)",
+    "valuesRu": "H1 (тип 1) / H2 (тип 2) / 0 (нет)",
+    "variants": "3",
+    "example": "H1"
+   },
+   {
+    "position": "5",
+    "block": "[CBL]",
+    "parameter": "Extension cable",
+    "parameterRu": "Кабель расширения",
+    "values": "C001-C603(per cable specification) / 0 (none)",
+    "valuesRu": "C001–C603 (по спецификации кабеля) / 0 (нет)",
+    "variants": "603",
+    "example": "0"
+   }
+  ],
+  "source_total_with_cable": "1953720",
+  "source_total_without_cable": "3240"
+ },
+ "catalog": [
+  {
+   "n": "1",
+   "raw": "BPT-A-0-0-0",
+   "sku": "BPT-A-0-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic",
+   "clinical": "",
+   "conn": "A",
+   "line": "0",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": null,
+   "issues": []
+  },
+  {
+   "n": "2",
+   "raw": "BPT-A-CL-0-0",
+   "sku": "BPT-A-CL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "3",
+   "raw": "BPT-A-RL-0-0",
+   "sku": "BPT-A-RL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "4",
+   "raw": "BPT-A-BL-0-0",
+   "sku": "BPT-A-BL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "5",
+   "raw": "BPT-A-CL1-0-0",
+   "sku": "BPT-A-CL1-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "6",
+   "raw": "BPT-A-RL1-0-0",
+   "sku": "BPT-A-RL1-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL1",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "7",
+   "raw": "BPT-A-BL1-0-0",
+   "sku": "BPT-A-BL1-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL1",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "8",
+   "raw": "BPT-A-CL2-0-0",
+   "sku": "BPT-A-CL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "9",
+   "raw": "BPT-A-RL2-0-0",
+   "sku": "BPT-A-RL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "10",
+   "raw": "BPT-A-BL2-0-0",
+   "sku": "BPT-A-BL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "11",
+   "raw": "BPT-A-BCRL-0-0",
+   "sku": "BPT-A-BCRL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCRL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "12",
+   "raw": "BPT-A-BCCL-0-0",
+   "sku": "BPT-A-BCCL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCCL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "13",
+   "raw": "BPT-A-BCRL2-0-0",
+   "sku": "BPT-A-BCRL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCRL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "14",
+   "raw": "BPT-A-BCCL2-0-0",
+   "sku": "BPT-A-BCCL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCCL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "15",
+   "raw": "BPT-A-BSRL-0-0",
+   "sku": "BPT-A-BSRL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BSRL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "16",
+   "raw": "BPT-A-BSCL-0",
+   "sku": "BPT-A-BSCL-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BSCL",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": [
+    {
+     "code": "normalized"
+    }
+   ]
+  },
+  {
+   "n": "17",
+   "raw": "BPT-A-BSRL2-0",
+   "sku": "BPT-A-BSRL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BSRL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": [
+    {
+     "code": "normalized"
+    }
+   ]
+  },
+  {
+   "n": "18",
+   "raw": "BPT-A-BSCL2-0",
+   "sku": "BPT-A-BSCL2-0-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, basic extened",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "none",
+   "hold": "none",
+   "cable": "none",
+   "note": "Basic extened",
+   "clinical": "",
+   "conn": "A",
+   "line": "BSCL2",
+   "infCode": "0",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": [
+    {
+     "code": "normalized"
+    }
+   ]
+  },
+  {
+   "n": "19",
+   "raw": "BPT-A-CL-1W-0",
+   "sku": "BPT-A-CL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "20",
+   "raw": "BPT-A-RL-1W-0",
+   "sku": "BPT-A-RL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "21",
+   "raw": "BPT-A-BL-1W-0",
+   "sku": "BPT-A-BL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "22",
+   "raw": "BPT-A-CL1-1W-0",
+   "sku": "BPT-A-CL1-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "23",
+   "raw": "BPT-A-RL1-1W-0",
+   "sku": "BPT-A-RL1-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL1",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "24",
+   "raw": "BPT-A-BL1-1W-0",
+   "sku": "BPT-A-BL1-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL1",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "25",
+   "raw": "BPT-A-CL2-1W-0",
+   "sku": "BPT-A-CL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "26",
+   "raw": "BPT-A-RL2-1W-0",
+   "sku": "BPT-A-RL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "27",
+   "raw": "BPT-A-BL2-1W-0",
+   "sku": "BPT-A-BL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "28",
+   "raw": "BPT-A-BCRL-1W-0",
+   "sku": "BPT-A-BCRL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCRL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "29",
+   "raw": "BPT-A-BCCL-1W-0",
+   "sku": "BPT-A-BCCL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCCL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "30",
+   "raw": "BPT-A-BCRL2-1W-0",
+   "sku": "BPT-A-BCRL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCRL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "31",
+   "raw": "BPT-A-BCCL2-1W-0",
+   "sku": "BPT-A-BCCL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BCCL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "32",
+   "raw": "BPT-A-BSRL-1W-0",
+   "sku": "BPT-A-BSRL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BSRL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "33",
+   "raw": "BPT-A-CL-BSCL--1W-0",
+   "sku": "BPT-A-CL-BSCL-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BSCL",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": [
+    {
+     "code": "normalized"
+    },
+    {
+     "code": "qty_mismatch",
+     "qty": "1",
+     "pieces": 2
+    },
+    {
+     "code": "inf_mismatch",
+     "pieces": 2,
+     "inf": "1W"
+    }
+   ]
+  },
+  {
+   "n": "34",
+   "raw": "BPT-A-CL-BSRL2--1W-0",
+   "sku": "BPT-A-CL-BSRL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BSRL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": [
+    {
+     "code": "normalized"
+    },
+    {
+     "code": "qty_mismatch",
+     "qty": "1",
+     "pieces": 2
+    },
+    {
+     "code": "inf_mismatch",
+     "pieces": 2,
+     "inf": "1W"
+    }
+   ]
+  },
+  {
+   "n": "35",
+   "raw": "BPT-A-CL-BSCL2--1W-0",
+   "sku": "BPT-A-CL-BSCL2-1W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "none",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BSCL2",
+   "infCode": "1W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": [
+    {
+     "code": "normalized"
+    },
+    {
+     "code": "qty_mismatch",
+     "qty": "1",
+     "pieces": 2
+    },
+    {
+     "code": "inf_mismatch",
+     "pieces": 2,
+     "inf": "1W"
+    }
+   ]
+  },
+  {
+   "n": "36",
+   "raw": "BPT-A-2CL-2W-0",
+   "sku": "BPT-A-2CL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "37",
+   "raw": "BPT-A-2CL1-2W-0",
+   "sku": "BPT-A-2CL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "38",
+   "raw": "BPT-A-2CL2-2W-0",
+   "sku": "BPT-A-2CL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "39",
+   "raw": "BPT-A-RL-BL-2W-0",
+   "sku": "BPT-A-RL-BL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL-BL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "40",
+   "raw": "BPT-A-RL1-BL1-2W-0",
+   "sku": "BPT-A-RL1-BL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL1-BL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "41",
+   "raw": "BPT-A-RL2-BL2-2W-0",
+   "sku": "BPT-A-RL2-BL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL2-BL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "42",
+   "raw": "BPT-A-CL-BCCL-2W-0",
+   "sku": "BPT-A-CL-BCCL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BCCL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "43",
+   "raw": "BPT-A-CL-BSCL-2W-0",
+   "sku": "BPT-A-CL-BSCL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BSCL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "44",
+   "raw": "BPT-A-CL1-BCCL1-2W-0",
+   "sku": "BPT-A-CL1-BCCL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1-BCCL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "45",
+   "raw": "BPT-A-CL1-BSCL1-2W-0",
+   "sku": "BPT-A-CL1-BSCL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1-BSCL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "46",
+   "raw": "BPT-A-CL2-BCCL2-2W-0",
+   "sku": "BPT-A-CL2-BCCL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2-BCCL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "47",
+   "raw": "BPT-A-CL2-BSCL2-2W-0",
+   "sku": "BPT-A-CL2-BSCL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2-BSCL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "48",
+   "raw": "BPT-A-BL-BCRL-2W-0",
+   "sku": "BPT-A-BL-BCRL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL-BCRL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "49",
+   "raw": "BPT-A-BL-BSRL-2W-0",
+   "sku": "BPT-A-BL-BSRL-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL-BSRL",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "50",
+   "raw": "BPT-A-BL1-BCRL1-2W-0",
+   "sku": "BPT-A-BL1-BCRL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL1-BCRL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "51",
+   "raw": "BPT-A-BL1-BSRL1-2W-0",
+   "sku": "BPT-A-BL1-BSRL1-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL1-BSRL1",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "52",
+   "raw": "BPT-A-BL2-BCRL2-2W-0",
+   "sku": "BPT-A-BL2-BCRL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL2-BCRL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "53",
+   "raw": "BPT-A-BL2-BSRL2-2W-0",
+   "sku": "BPT-A-BL2-BSRL2-2W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "1",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "BL2-BSRL2",
+   "infCode": "2W",
+   "holdCode": "0",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "54",
+   "raw": "BPT-A-3CL-3W-0",
+   "sku": "BPT-A-3CL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "3CL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "55",
+   "raw": "BPT-A-3CL1-3W-0",
+   "sku": "BPT-A-3CL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "3CL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "56",
+   "raw": "BPT-A-3CL2-3W-0",
+   "sku": "BPT-A-3CL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "3CL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "57",
+   "raw": "BPT-A-CL-BL-RL-3W-0",
+   "sku": "BPT-A-CL-BL-RL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BL-RL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "58",
+   "raw": "BPT-A-CL1-BL1-RL1-3W-0",
+   "sku": "BPT-A-CL1-BL1-RL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1-BL1-RL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "59",
+   "raw": "BPT-A-CL2-BL2-RL2-3W-0",
+   "sku": "BPT-A-CL2-BL2-RL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "3",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2-BL2-RL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "60",
+   "raw": "BPT-A-2CL-BCCL-3W-0",
+   "sku": "BPT-A-2CL-BCCL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL-BCCL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "61",
+   "raw": "BPT-A-2CL-BSCL-3W-0",
+   "sku": "BPT-A-2CL-BSCL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL-BSCL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "62",
+   "raw": "BPT-A-2CL1-BCCL1-3W-0",
+   "sku": "BPT-A-2CL1-BCCL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL1-BCCL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "63",
+   "raw": "BPT-A-2CL1-BSCL1-3W-0",
+   "sku": "BPT-A-2CL1-BSCL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL1-BSCL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "64",
+   "raw": "BPT-A-2CL2-BCCL2-3W-0",
+   "sku": "BPT-A-2CL2-BCCL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL2-BCCL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "65",
+   "raw": "BPT-A-2CL2-BSCL2-3W-0",
+   "sku": "BPT-A-2CL2-BSCL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL2-BSCL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "66",
+   "raw": "BPT-A-CL-BL-BCRL-3W-0",
+   "sku": "BPT-A-CL-BL-BCRL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BL-BCRL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "67",
+   "raw": "BPT-A-CL-BL-BSRL-3W-0",
+   "sku": "BPT-A-CL-BL-BSRL-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL-BL-BSRL",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "68",
+   "raw": "BPT-A-CL1-BL1-BCRL1-3W-0",
+   "sku": "BPT-A-CL1-BL1-BCRL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1-BL1-BCRL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "69",
+   "raw": "BPT-A-CL1-BL1-BSRL1-3W-0",
+   "sku": "BPT-A-CL1-BL1-BSRL1-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL1-BL1-BSRL1",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "70",
+   "raw": "BPT-A-CL2-BL2-BCRL2-3W-0",
+   "sku": "BPT-A-CL2-BL2-BCRL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2-BL2-BCRL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "71",
+   "raw": "BPT-A-CL2-BL2-BSRL2-3W-0",
+   "sku": "BPT-A-CL2-BL2-BSRL2-3W-0",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (three way)",
+   "type": "Abbott",
+   "qty": "3",
+   "stdLine": "2",
+   "closedLine": "1",
+   "inf": "1",
+   "hold": "none",
+   "cable": "none",
+   "note": "Standard kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "CL2-BL2-BSRL2",
+   "infCode": "3W",
+   "holdCode": "0",
+   "pieces": 3,
+   "issues": []
+  },
+  {
+   "n": "72",
+   "raw": "BPT-A-RL-1W-H1",
+   "sku": "BPT-A-RL-1W-H1",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (one way)",
+   "type": "Abbott",
+   "qty": "1",
+   "stdLine": "1",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "1 pcs of type1",
+   "cable": "none",
+   "note": "Compound kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "RL",
+   "infCode": "1W",
+   "holdCode": "H1",
+   "pieces": 1,
+   "issues": []
+  },
+  {
+   "n": "73",
+   "raw": "BPT-A-2CL-2W-H2",
+   "sku": "BPT-A-2CL-2W-H2",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "1 pcs of type2",
+   "cable": "none",
+   "note": "Compound kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "2CL",
+   "infCode": "2W",
+   "holdCode": "H2",
+   "pieces": 2,
+   "issues": []
+  },
+  {
+   "n": "74",
+   "raw": "BPT-A-3CL-3W-H1",
+   "sku": "BPT-A-3CL-3W-H1",
+   "name": "Blood Pressure Transducer Kit, Abbott connector, standard kit (two way)",
+   "type": "Abbott",
+   "qty": "2",
+   "stdLine": "2",
+   "closedLine": "none",
+   "inf": "1",
+   "hold": "1 pcs of type1",
+   "cable": "none",
+   "note": "Compound kit",
+   "clinical": "",
+   "conn": "A",
+   "line": "3CL",
+   "infCode": "3W",
+   "holdCode": "H1",
+   "pieces": 3,
+   "issues": [
+    {
+     "code": "qty_mismatch",
+     "qty": "2",
+     "pieces": 3
+    },
+    {
+     "code": "name_two_way"
+    }
+   ]
+  }
+ ],
+ "sourceCounts": {
+  "catalog_total": "Total Basic / Basic extended/ standard kits in catalog:71*9=639",
+  "catalog_formula": "Total theoretical configurations (no cable): 71*9*3=1917 | With 603 cable types: 1155951"
+ },
+ "legend": [
+  {
+   "key": "Basic",
+   "en": "Basic",
+   "ru": "Базовый",
+   "textEn": "Basic configuration (transducer + caps only)",
+   "textRu": "Базовая конфигурация (только трансдьюсер и крышки)"
+  },
+  {
+   "key": "Basic extended",
+   "en": "Basic extended",
+   "ru": "Базовый расширенный",
+   "textEn": "Basic + extension line (pressure line or extension tube)",
+   "textRu": "Базовая + линия (линия давления или удлинитель)"
+  },
+  {
+   "key": "Standard kit",
+   "en": "Standard kit",
+   "ru": "Стандартный набор",
+   "textEn": "Basic extended (1/2/3 pcs) + one/two/three-way infusion set",
+   "textRu": "Расширенная база (1/2/3 шт) + инфузионный набор на 1/2/3 хода"
+  },
+  {
+   "key": "Compound kit",
+   "en": "Compound kit",
+   "ru": "Составной набор",
+   "textEn": "Standard kit + 1 pc of holder (IV mount)",
+   "textRu": "Стандартный набор + 1 крепление (IV mount)"
+  },
+  {
+   "key": "Full Kit",
+   "en": "Full kit",
+   "ru": "Полный набор",
+   "textEn": "Compound kit + 1 pc of extension cable",
+   "textRu": "Составной набор + 1 кабель расширения"
+  }
+ ]
+}

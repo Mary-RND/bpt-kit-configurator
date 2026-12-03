@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="app.docTitle">BPT Kit Configurator — сборка кодов классификации</title>
+<meta name="description" content="Конфигуратор SKU наборов для инвазивного измерения артериального давления BPT">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span>BPT</span></div>
+    <div class="brand-text">
+      <h1 data-i18n="app.title">Конфигуратор наборов BPT</h1>
+      <p data-i18n="app.subtitle">Инвазивное измерение артериального давления · сборка кода по классификатору</p>
+    </div>
+  </div>
+
+  <nav class="tabs" id="tabs" data-i18n-aria="app.navAria" aria-label="Разделы">
+    <button type="button" class="tab active" data-tab="build"><span data-i18n="tab.build">Сборка</span></button>
+    <button type="button" class="tab" data-tab="guide"><span data-i18n="tab.guide">Инструкция</span></button>
+    <button type="button" class="tab" data-tab="catalog"><span data-i18n="tab.catalog">Каталог</span> <span class="tab-count" id="catCount"></span></button>
+    <button type="button" class="tab" data-tab="ref"><span data-i18n="tab.ref">Справочник</span></button>
+    <button type="button" class="tab" data-tab="decode"><span data-i18n="tab.decode">Декодер</span></button>
+    <button type="button" class="tab" data-tab="saved"><span data-i18n="tab.saved">Мои сборки</span> <span class="tab-count" id="savedCount">0</span></button>
+  </nav>
+
+  <div class="top-actions">
+    <div class="lang-switch" id="langSwitch" role="group" data-i18n-aria="app.langAria" aria-label="Язык интерфейса">
+      <button type="button" data-lang="ru" class="active">RU</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <button type="button" class="icon-btn" id="themeBtn" data-i18n-title="app.theme" data-i18n-aria="app.theme" title="Переключить тему" aria-label="Переключить тему">◐</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= СБОРКА ================= -->
+  <section class="tab-panel active" id="tab-build">
+    <div class="build-grid">
+
+      <div class="steps" id="steps">
+
+        <div class="intro">
+          <div class="intro-text">
+            <span data-i18n-html="build.intro"><strong>Соберите артикул за пять шагов.</strong> Каждый блок кода — параметр изделия из конструкторской документации. <span class="mono">0</span> означает «компонент не включён».</span>
+            <button type="button" class="guide-link" id="openGuide" data-i18n="build.guideLink">Как пользоваться →</button>
+          </div>
+          <div class="progress" id="progress"></div>
+        </div>
+
+        <!-- 01 CONN -->
+        <section class="step" id="step-conn">
+          <div class="step-head">
+            <div class="step-num">01</div>
+            <div>
+              <h2 data-i18n-html="step.conn.title">Разъём монитора <span class="block-tag">[CONN]</span></h2>
+              <p data-i18n="step.conn.desc">Тип совместимого пациента-монитора. Базовый компонент — трансдьюсер давления.</p>
+            </div>
+            <div class="step-value" id="val-conn">не выбран</div>
+          </div>
+          <div class="option-grid conn-grid" id="connGrid"></div>
+        </section>
+
+        <!-- 02 LINE -->
+        <section class="step" id="step-line">
+          <div class="step-head">
+            <div class="step-num">02</div>
+            <div>
+              <h2 data-i18n-html="step.line.title">Линия / магистраль <span class="block-tag">[LINE]</span></h2>
+              <p data-i18n="step.line.desc">Стандартная линия давления или линия с закрытой системой забора крови.</p>
+            </div>
+            <div class="step-value" id="val-line">не выбрана</div>
+          </div>
+
+          <div class="line-toolbar">
+            <div class="search">
+              <span class="search-ico">⌕</span>
+              <input type="search" id="lineSearch" data-i18n-placeholder="line.search" placeholder="Поиск по коду или описанию…" autocomplete="off">
+              <kbd>/</kbd>
+            </div>
+            <div class="filters" id="lineFilters">
+              <button type="button" class="chip active" data-filter="pieces" data-value="all" data-i18n="line.filter.all">Все</button>
+              <button type="button" class="chip" data-filter="pieces" data-value="1" data-i18n="line.filter.p1">1 шт</button>
+              <button type="button" class="chip" data-filter="pieces" data-value="2" data-i18n="line.filter.p2">2 шт</button>
+              <button type="button" class="chip" data-filter="pieces" data-value="3" data-i18n="line.filter.p3">3 шт</button>
+              <span class="filter-sep"></span>
+              <button type="button" class="chip active" data-filter="closed" data-value="all" data-i18n="line.filter.allTypes">Все типы</button>
+              <button type="button" class="chip" data-filter="closed" data-value="type1" data-i18n="line.filter.type1">Тип 1</button>
+              <button type="button" class="chip" data-filter="closed" data-value="type2" data-i18n="line.filter.type2">Тип 2</button>
+              <button type="button" class="chip" data-filter="closed" data-value="none" data-i18n="line.filter.none">Без закрытой системы</button>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="onlyCompatible">
+              <span data-i18n="line.onlyCompatible">Только совместимые</span>
+            </label>
+          </div>
+
+          <div class="line-groups" id="lineGroups"></div>
+        </section>
+
+        <!-- 03 INF -->
+        <section class="step" id="step-inf">
+          <div class="step-head">
+            <div class="step-num">03</div>
+            <div>
+              <h2 data-i18n-html="step.inf.title">Инфузионный набор <span class="block-tag">[INF]</span></h2>
+              <p data-i18n="step.inf.desc">Число ходов набора. По каталогу сочетается с числом линий в комплекте.</p>
+            </div>
+            <div class="step-value" id="val-inf">не выбран</div>
+          </div>
+          <div class="option-grid inf-grid" id="infGrid"></div>
+          <div class="hint" id="infHint"></div>
+        </section>
+
+        <!-- 04 HOLD -->
+        <section class="step" id="step-hold">
+          <div class="step-head">
+            <div class="step-num">04</div>
+            <div>
+              <h2 data-i18n-html="step.hold.title">Крепление <span class="block-tag">[HOLD]</span></h2>
+              <p data-i18n="step.hold.desc">Держатель IV-магистрали. Входит в составной и полный набор.</p>
+            </div>
+            <div class="step-value" id="val-hold">не выбрано</div>
+          </div>
+          <div class="option-grid hold-grid" id="holdGrid"></div>
+        </section>
+
+        <!-- 05 CBL -->
+        <section class="step" id="step-cable">
+          <div class="step-head">
+            <div class="step-num">05</div>
+            <div>
+              <h2 data-i18n-html="step.cable.title">Кабель расширения <span class="block-tag">[CBL]</span></h2>
+              <p data-i18n="step.cable.desc">603 типа кабеля по спецификации. В каталоге хранится отдельной колонкой.</p>
+            </div>
+            <div class="step-value" id="val-cable">без кабеля</div>
+          </div>
+          <div class="cable-box">
+            <label class="radio-card" id="cableNone">
+              <input type="radio" name="cable" value="0" checked>
+              <span class="radio-body">
+                <strong data-i18n="cable.noneTitle">Без кабеля</strong>
+                <small data-i18n="cable.noneSub">Блок [CBL] = 0</small>
+              </span>
+            </label>
+            <label class="radio-card" id="cableSome">
+              <input type="radio" name="cable" value="1">
+              <span class="radio-body">
+                <strong data-i18n="cable.someTitle">С кабелем</strong>
+                <small data-i18n="cable.someSub">C001 … C603</small>
+              </span>
+            </label>
+            <div class="cable-input" id="cableInputWrap">
+              <label for="cableInput" data-i18n="cable.label">Код кабеля</label>
+              <input type="text" id="cableInput" list="cableList" data-i18n-placeholder="cable.placeholder" placeholder="C001" maxlength="4" autocomplete="off">
+              <datalist id="cableList"></datalist>
+              <span class="cable-hint" id="cableHint">Введите номер 001–603</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 CAPS -->
+        <section class="step" id="step-caps">
+          <div class="step-head">
+            <div class="step-num">06</div>
+            <div>
+              <h2 data-i18n="step.caps.title">Крышки и маркировка</h2>
+              <p data-i18n="step.caps.desc">Входят в трансдьюсер. Количество не меняет базовый SKU.</p>
+            </div>
+            <div class="step-value muted" data-i18n="caps.outside">вне SKU</div>
+          </div>
+          <div class="caps-grid" id="capsGrid"></div>
+        </section>
+
+      </div>
+
+      <!-- ================= SIDEBAR ================= -->
+      <aside class="summary" id="summary">
+        <div class="summary-card">
+
+          <div class="summary-top">
+            <span class="class-badge" id="classBadge">Basic</span>
+            <span class="summary-label" data-i18n="summary.codeLabel">Код изделия</span>
+          </div>
+
+          <div class="sku" id="skuBlocks" aria-live="polite"></div>
+          <div class="sku-full" id="skuFull"></div>
+
+          <div class="summary-actions">
+            <button type="button" class="btn primary" id="copySku" data-i18n="summary.copy">Копировать SKU</button>
+            <button type="button" class="btn" id="saveBuild" data-i18n="summary.save">Сохранить</button>
+          </div>
+
+          <button type="button" class="summary-toggle" id="summaryToggle" aria-expanded="false">
+            <span data-i18n="summary.toggle">Состав и проверка</span>
+            <span class="toggle-meta" id="toggleMeta"></span>
+            <span class="toggle-arrow">▾</span>
+          </button>
+
+          <div class="summary-section">
+            <h3 data-i18n="summary.composition">Состав набора</h3>
+            <ul class="composition" id="composition"></ul>
+          </div>
+
+          <div class="summary-section">
+            <h3><span data-i18n="summary.checks">Проверка</span> <span class="check-count" id="checkCount"></span></h3>
+            <ul class="checks" id="checks"></ul>
+          </div>
+
+          <div class="summary-section">
+            <h3 data-i18n="summary.export">Экспорт</h3>
+            <div class="export-row">
+              <button type="button" class="btn small" id="exportTxt" data-i18n="summary.exportTxt">Спецификация .txt</button>
+              <button type="button" class="btn small" id="exportJson" data-i18n="summary.exportJson">JSON</button>
+              <button type="button" class="btn small" id="resetBtn" data-i18n="summary.reset">Сбросить</button>
+            </div>
+          </div>
+
+          <div class="summary-foot">
+            <span id="footStats"></span>
+            <a href="#" id="toRef" data-i18n="summary.toRef">Структура SKU →</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ================= ИНСТРУКЦИЯ ================= -->
+  <section class="tab-panel" id="tab-guide">
+    <div class="guide">
+      <div class="guide-toolbar">
+        <div class="lang-switch" id="guideLang" role="group" data-i18n-aria="guide.langAria" aria-label="Язык инструкции">
+          <button type="button" data-lang="ru" class="active">RU</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="btn small" id="printGuide" data-i18n="guide.print">Печать</button>
+      </div>
+      <div id="guideContent"></div>
+    </div>
+  </section>
+
+  <!-- ================= КАТАЛОГ ================= -->
+  <section class="tab-panel" id="tab-catalog">
+    <div class="page-head">
+      <div>
+        <h2 data-i18n="catalog.title">Каталог стандартных наборов</h2>
+        <p data-i18n-html="catalog.desc">74 позиции из листа <span class="mono">Kit Catalog</span>. Нажмите «Загрузить», чтобы открыть конфигурацию в сборщике.</p>
+      </div>
+      <div class="page-tools">
+        <div class="search compact">
+          <span class="search-ico">⌕</span>
+          <input type="search" id="catSearch" data-i18n-placeholder="catalog.search" placeholder="Поиск по SKU или названию…" autocomplete="off">
+        </div>
+        <select id="catFilter" class="select">
+          <option value="all" data-i18n="catalog.allClasses">Все классы</option>
+          <option value="basic" data-i18n="class.basic">Basic</option>
+          <option value="ext" data-i18n="class.ext">Basic extended</option>
+          <option value="standard" data-i18n="class.standard">Standard kit</option>
+          <option value="compound" data-i18n="class.compound">Compound kit</option>
+        </select>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table" id="catalogTable">
+        <thead>
+          <tr>
+            <th data-i18n="catalog.th.n">#</th>
+            <th data-i18n="catalog.th.sku">SKU</th>
+            <th data-i18n="catalog.th.class">Класс</th>
+            <th data-i18n="catalog.th.line">Линия</th>
+            <th data-i18n="catalog.th.inf">Инф.</th>
+            <th data-i18n="catalog.th.hold">Крепление</th>
+            <th data-i18n="catalog.th.cable">Кабель</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="catalogBody"></tbody>
+      </table>
+    </div>
+    <div class="table-note" id="catalogNote"></div>
+  </section>
+
+  <!-- ================= СПРАВОЧНИК ================= -->
+  <section class="tab-panel" id="tab-ref">
+    <div class="page-head">
+      <div>
+        <h2 data-i18n="ref.title">Справочник классификатора</h2>
+        <p data-i18n="ref.desc">Блоки кода, совместимые разъёмы, линии, крышки и правила образования SKU.</p>
+      </div>
+    </div>
+
+    <div class="ref-grid">
+      <article class="ref-card wide">
+        <h3 data-i18n="ref.structure">Структура SKU</h3>
+        <div class="formula" id="refFormula"></div>
+        <p class="ref-intro" id="refIntro"></p>
+        <div class="table-wrap inner">
+          <table class="data-table small" id="structureTable">
+            <thead><tr>
+              <th data-i18n="ref.th.pos">Поз.</th>
+              <th data-i18n="ref.th.block">Блок</th>
+              <th data-i18n="ref.th.param">Параметр</th>
+              <th data-i18n="ref.th.values">Значения</th>
+              <th data-i18n="ref.th.variants">Вариантов</th>
+            </tr></thead>
+            <tbody id="structureBody"></tbody>
+          </table>
+        </div>
+        <div class="callout" id="refNote"></div>
+      </article>
+
+      <article class="ref-card">
+        <h3 data-i18n="ref.connectors">Разъёмы мониторов</h3>
+        <table class="data-table small" id="connTable">
+          <thead><tr>
+            <th data-i18n="ref.th.code">Код</th>
+            <th data-i18n="ref.th.brand">Бренд</th>
+            <th data-i18n="ref.th.compat">Совместимость</th>
+          </tr></thead>
+          <tbody id="connBody"></tbody>
+        </table>
+      </article>
+
+      <article class="ref-card">
+        <h3 data-i18n="ref.caps">Крышки</h3>
+        <table class="data-table small" id="capTable">
+          <thead><tr>
+            <th data-i18n="ref.th.code">Код</th>
+            <th data-i18n="ref.th.desc">Описание</th>
+            <th data-i18n="ref.th.qty">Кол-во</th>
+          </tr></thead>
+          <tbody id="capBody"></tbody>
+        </table>
+        <h3 class="mt" data-i18n="ref.holdersCable">Крепления и кабель</h3>
+        <table class="data-table small" id="accTable">
+          <thead><tr>
+            <th data-i18n="ref.th.code">Код</th>
+            <th data-i18n="ref.th.desc">Описание</th>
+          </tr></thead>
+          <tbody id="accBody"></tbody>
+        </table>
+      </article>
+
+      <article class="ref-card wide">
+        <h3><span data-i18n="ref.lines">Линии и магистрали</span> <span class="muted" id="lineRefCount"></span></h3>
+        <div class="table-wrap inner tall">
+          <table class="data-table small" id="lineRefTable">
+            <thead>
+              <tr>
+                <th data-i18n="ref.th.code">Код</th>
+                <th data-i18n="ref.th.short">Краткий</th>
+                <th data-i18n="ref.th.desc">Описание</th>
+                <th data-i18n="ref.th.pcs">Шт</th>
+                <th data-i18n="ref.th.color">Цвет</th>
+                <th data-i18n="ref.th.len">Длина</th>
+                <th data-i18n="ref.th.closed">Закр. система</th>
+              </tr>
+            </thead>
+            <tbody id="lineRefBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="ref-card wide">
+        <h3 data-i18n="ref.classes">Классы наборов</h3>
+        <div class="legend-grid" id="legendGrid"></div>
+      </article>
+
+      <article class="ref-card wide">
+        <h3 data-i18n="ref.stats">Расчёт вариантов</h3>
+        <div class="stats-grid" id="statsGrid"></div>
+        <div class="callout warn" id="statsNote"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= ДЕКОДЕР ================= -->
+  <section class="tab-panel" id="tab-decode">
+    <div class="page-head">
+      <div>
+        <h2 data-i18n="decode.title">Декодер кода</h2>
+        <p data-i18n="decode.desc">Вставьте артикул — разберём по блокам и проверим по справочнику. Поддерживаются 4 и 5 блоков.</p>
+      </div>
+    </div>
+    <div class="decoder">
+      <div class="decoder-input">
+        <input type="text" id="decodeInput" data-i18n-placeholder="decode.placeholder" placeholder="BPT-A-CL-1W-0" autocomplete="off" spellcheck="false">
+        <button type="button" class="btn primary" id="decodeBtn" data-i18n="decode.btn">Разобрать</button>
+      </div>
+      <div class="decoder-examples">
+        <span data-i18n="decode.examples">Примеры:</span>
+        <button type="button" class="link-btn" data-example="BPT-A-0-0-0">BPT-A-0-0-0</button>
+        <button type="button" class="link-btn" data-example="BPT-R-CL2-1W-H1">BPT-R-CL2-1W-H1</button>
+        <button type="button" class="link-btn" data-example="BPT-N-3CL-3W-H2-C042">BPT-N-3CL-3W-H2-C042</button>
+      </div>
+      <div id="decodeResult"></div>
+    </div>
+  </section>
+
+  <!-- ================= СОХРАНЁННЫЕ ================= -->
+  <section class="tab-panel" id="tab-saved">
+    <div class="page-head">
+      <div>
+        <h2 data-i18n="saved.title">Мои сборки</h2>
+        <p data-i18n="saved.desc">Сохраняются локально в браузере. Можно вернуться к конфигурации или выгрузить всё в JSON.</p>
+      </div>
+      <div class="page-tools">
+        <button type="button" class="btn small" id="exportAll" data-i18n="saved.exportAll">Выгрузить всё</button>
+      </div>
+    </div>
+    <div id="savedList" class="saved-list"></div>
+  </section>
+
+</main>
+
+<footer class="page-foot">
+  <span><span data-i18n="footer.source">Источник:</span> <span id="srcName"></span></span>
+  <span><span data-i18n="footer.generated">Сборка данных:</span> <span id="srcDate"></span></span>
+  <span class="muted" data-i18n="footer.local">Локальный файл · данные не отправляются в сеть</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.BPT_DATA = /*__DATA__*/;</script>
+<script>/*__I18N__*/</script>
+<script>/*__GUIDE__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>
